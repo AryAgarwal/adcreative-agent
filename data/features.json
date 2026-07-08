@@ -1,0 +1,101 @@
+[
+  {
+    "ad_id": "doordash_all_the_ads",
+    "has_video": true,
+    "first_cut_time_s": 11.428083333333333,
+    "cuts_per_second": 4.3623043623043625,
+    "text_in_first_2s": true,
+    "text_density": 0.7,
+    "first_line_transcript": "Enter this promo code here, for a chance to win stuff from all of the ads.",
+    "audio_energy_variance": 0.00036478956462815404,
+    "skipped_features": []
+  },
+  {
+    "ad_id": "grammarly_enhance_your_writing",
+    "has_video": true,
+    "first_cut_time_s": 3.9583333333333335,
+    "cuts_per_second": 0.3626373626373626,
+    "text_in_first_2s": true,
+    "text_density": 0.7868852459016393,
+    "first_line_transcript": "If you write anything on your computer, you need to get grammar.",
+    "audio_energy_variance": 0.0002734964364208281,
+    "skipped_features": []
+  },
+  {
+    "ad_id": "temu_shop_like_a_billionaire",
+    "has_video": true,
+    "first_cut_time_s": 2.12,
+    "cuts_per_second": 0.7,
+    "text_in_first_2s": false,
+    "text_density": 0.23809523809523808,
+    "first_line_transcript": "I like it, it's mine",
+    "audio_energy_variance": 0.0006950136739760637,
+    "skipped_features": []
+  },
+  {
+    "ad_id": "venmo_everything_venmo_can_buy",
+    "has_video": true,
+    "first_cut_time_s": 1.7934583333333332,
+    "cuts_per_second": 0.6327006327006327,
+    "text_in_first_2s": false,
+    "text_density": 0.3333333333333333,
+    "first_line_transcript": "Wait, I thought Zenmei was for paying people.",
+    "audio_energy_variance": 0.0021374733187258244,
+    "skipped_features": []
+  },
+  {
+    "ad_id": "sofi_bad_banking_red_flags",
+    "has_video": true,
+    "first_cut_time_s": 1.0427083333333333,
+    "cuts_per_second": 0.532061558413847,
+    "text_in_first_2s": true,
+    "text_density": 0.47540983606557374,
+    "first_line_transcript": "I was having challenges with my old bank.",
+    "audio_energy_variance": 0.0003863148158416152,
+    "skipped_features": []
+  },
+  {
+    "ad_id": "chime_youre_making_it",
+    "has_video": true,
+    "first_cut_time_s": 1.001,
+    "cuts_per_second": 0.6327006327006327,
+    "text_in_first_2s": true,
+    "text_density": 0.30833333333333335,
+    "first_line_transcript": "Time exists to help everyday Americans make it.",
+    "audio_energy_variance": 0.00509654451161623,
+    "skipped_features": []
+  },
+  {
+    "ad_id": "rocket_money_dave_tv",
+    "has_video": true,
+    "first_cut_time_s": 2.2689333333333335,
+    "cuts_per_second": 0.33989678960093156,
+    "text_in_first_2s": true,
+    "text_density": 0.8308823529411765,
+    "first_line_transcript": "I'm gonna rip.",
+    "audio_energy_variance": 0.0051375762559473515,
+    "skipped_features": []
+  },
+  {
+    "ad_id": "robinhood_we_are_all_investors",
+    "has_video": true,
+    "first_cut_time_s": 1.2083333333333333,
+    "cuts_per_second": 0.6961325966850829,
+    "text_in_first_2s": false,
+    "text_density": 0.18032786885245902,
+    "first_line_transcript": "Don't think you're an investor.",
+    "audio_energy_variance": 0.00036562231252901256,
+    "skipped_features": []
+  },
+  {
+    "ad_id": "klarna_smoooth_dogg",
+    "has_video": true,
+    "first_cut_time_s": 2.2,
+    "cuts_per_second": 0.5825565912117178,
+    "text_in_first_2s": false,
+    "text_density": 0.07142857142857142,
+    "first_line_transcript": null,
+    "audio_energy_variance": 0.009571695700287819,
+    "skipped_features": []
+  }
+]

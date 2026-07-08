@@ -1,0 +1,14 @@
+{"activity": "scrape_reference_ads", "status": "running", "detail": "", "timestamp": 1783528295.663522}
+{"activity": "scrape_reference_ads", "status": "completed", "detail": "", "timestamp": 1783528295.6642182}
+{"activity": "extract_creative_features", "status": "running", "detail": "", "timestamp": 1783528295.671252}
+{"activity": "extract_creative_features", "status": "completed", "detail": "", "timestamp": 1783528295.6715572}
+{"activity": "derive_rubric_weights", "status": "running", "detail": "", "timestamp": 1783528295.6770291}
+{"activity": "derive_rubric_weights", "status": "completed", "detail": "", "timestamp": 1783528295.679908}
+{"activity": "plan_shot_variants", "status": "running", "detail": "", "timestamp": 1783528295.685407}
+{"activity": "plan_shot_variants", "status": "completed", "detail": "", "timestamp": 1783528295.685694}
+{"activity": "generate_visuals", "status": "running", "detail": "", "timestamp": 1783528295.691136}
+{"activity": "generate_visuals", "status": "completed", "detail": "", "timestamp": 1783528304.917202}
+{"activity": "score_variants", "status": "running", "detail": "", "timestamp": 1783528304.941908}
+{"activity": "score_variants", "status": "completed", "detail": "", "timestamp": 1783528304.942864}
+{"activity": "rank_and_present", "status": "running", "detail": "", "timestamp": 1783528304.95099}
+{"activity": "rank_and_present", "status": "completed", "detail": "", "timestamp": 1783528304.951506}

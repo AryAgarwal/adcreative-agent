@@ -1,0 +1,53 @@
+{
+  "correlations": [
+    {
+      "feature": "first_cut_time_s",
+      "r": 0.5821116700159072,
+      "p_value": 0.10006799423586757,
+      "sample_size": 9,
+      "insufficient_signal": false,
+      "note": "Pearson r=0.582 (p=0.100) across n=9 reference ads",
+      "weight": 0.236
+    },
+    {
+      "feature": "cuts_per_second",
+      "r": 0.5218116456689977,
+      "p_value": 0.14961150485307317,
+      "sample_size": 9,
+      "insufficient_signal": false,
+      "note": "Pearson r=0.522 (p=0.150) across n=9 reference ads",
+      "weight": 0.2116
+    },
+    {
+      "feature": "text_in_first_2s",
+      "r": 0.3354101966249685,
+      "p_value": 0.37756754045595575,
+      "sample_size": 9,
+      "insufficient_signal": false,
+      "note": "Pearson r=0.335 (p=0.378) across n=9 reference ads",
+      "weight": 0.136
+    },
+    {
+      "feature": "text_density",
+      "r": 0.4540809030317889,
+      "p_value": 0.21952144929632741,
+      "sample_size": 9,
+      "insufficient_signal": false,
+      "note": "Pearson r=0.454 (p=0.220) across n=9 reference ads",
+      "weight": 0.1841
+    },
+    {
+      "feature": "audio_energy_variance",
+      "r": -0.5729626146036355,
+      "p_value": 0.10682621496345732,
+      "sample_size": 9,
+      "insufficient_signal": false,
+      "note": "Pearson r=-0.573 (p=0.107) across n=9 reference ads",
+      "weight": 0.2323
+    }
+  ],
+  "sample_size": 9,
+  "proxy_type": "manual_case_study_tier_1_to_5",
+  "min_sample_size_threshold": 5,
+  "caveat": "Derived from only 9 reference ads using an imperfect performance proxy (manual_case_study_tier_1_to_5). Correlations at this sample size are directional, not statistically reliable \u2014 treat weights as a rough, real-data-grounded starting point, not a validated model."
+}

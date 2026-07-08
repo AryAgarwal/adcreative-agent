@@ -1,0 +1,133 @@
+{
+  "budgeting_app_genz": {
+    "storyboards": [
+      {
+        "hook_angle": "Relatable micro-dilemma cold open",
+        "shots": [
+          {
+            "duration_seconds": 2,
+            "visual_description": "Young person (Gen-Z) at a coffee shop, looks at the menu, then sighs while checking a banking app on their phone.",
+            "on_screen_text": "Coffee OR rent?",
+            "voiceover_line": "Coffee or rent? Sometimes it feels like that, right?",
+            "shot_type": "hook",
+            "image_path": "budgeting_app_genz/variant0/shot0.jpg"
+          },
+          {
+            "duration_seconds": 3,
+            "visual_description": "Quick montage of overflowing email inbox with bill notifications, a messy desk with papers, and a confused expression on the user's face.",
+            "on_screen_text": "Overwhelmed by finances?",
+            "voiceover_line": "Bills, spending, saving... it's a lot when you're just starting out.",
+            "shot_type": "problem",
+            "image_path": "budgeting_app_genz/variant0/shot1.jpg"
+          },
+          {
+            "duration_seconds": 4,
+            "visual_description": "A hand smoothly navigating the budgeting app interface. Clean UI, colorful budget categories, and clear spending insights are visible.",
+            "on_screen_text": "[App Name] - Your Financial Co-pilot",
+            "voiceover_line": "But managing your money doesn't have to be a mystery. Meet [App Name].",
+            "shot_type": "solution",
+            "image_path": "budgeting_app_genz/variant0/shot2.jpg"
+          },
+          {
+            "duration_seconds": 3,
+            "visual_description": "Split screen: one side shows a stressed face, the other a smiling, relaxed face. The app displays 'Budget on track' and 'Savings Goal Achieved!' notifications.",
+            "on_screen_text": "Stress Less, Save More.",
+            "voiceover_line": "Track spending, hit goals, and finally breathe easy.",
+            "shot_type": "proof",
+            "image_path": "budgeting_app_genz/variant0/shot3.jpg"
+          },
+          {
+            "duration_seconds": 3,
+            "visual_description": "The app's logo prominently displayed on a smartphone screen, with a clear call to action button.",
+            "on_screen_text": "Get [App Name] Now! Link in Bio.",
+            "voiceover_line": "Download [App Name] today and take control.",
+            "shot_type": "cta",
+            "image_path": "budgeting_app_genz/variant0/shot4.jpg"
+          }
+        ]
+      },
+      {
+        "hook_angle": "Direct question/challenge",
+        "shots": [
+          {
+            "duration_seconds": 3,
+            "visual_description": "Young person looking confused at their phone, a thought bubble above their head asking 'Where did my money go?'.",
+            "on_screen_text": "Where did your money go?",
+            "voiceover_line": "Ever wonder where your last paycheck went before you even blinked?",
+            "shot_type": "hook",
+            "image_path": "budgeting_app_genz/variant1/shot0.jpg"
+          },
+          {
+            "duration_seconds": 3,
+            "visual_description": "Rapid montage of small, impulsive purchases: a coffee, a snack from a vending machine, a quick online clothing order confirmation.",
+            "on_screen_text": "The 'little stuff' adds up.",
+            "voiceover_line": "That 'little' stuff adds up fast. Leaving you feeling drained.",
+            "shot_type": "problem",
+            "image_path": "budgeting_app_genz/variant1/shot1.jpg"
+          },
+          {
+            "duration_seconds": 4,
+            "visual_description": "The budgeting app dashboard clearly displaying categories, remaining budget, and recent transactions. User nods in understanding.",
+            "on_screen_text": "Real-Time Spending Insights.",
+            "voiceover_line": "[App Name] gives you instant clarity on every dollar. See exactly where your money goes.",
+            "shot_type": "solution",
+            "image_path": "budgeting_app_genz/variant1/shot2.jpg"
+          },
+          {
+            "duration_seconds": 2,
+            "visual_description": "User checks the app, smiles, and confidently puts back an impulse item they were about to buy.",
+            "on_screen_text": "Budgeting Made Easy.",
+            "voiceover_line": "Make smarter choices, effortlessly.",
+            "shot_type": "proof",
+            "image_path": "budgeting_app_genz/variant1/shot3.jpg"
+          },
+          {
+            "duration_seconds": 3,
+            "visual_description": "App icon on a smartphone screen, a finger tapping it. App Store and Google Play logos visible.",
+            "on_screen_text": "Take Control. Download [App Name].",
+            "voiceover_line": "Stop guessing, start managing. Download [App Name] free now!",
+            "shot_type": "cta",
+            "image_path": "budgeting_app_genz/variant1/shot4.jpg"
+          }
+        ]
+      },
+      {
+        "hook_angle": "Before & After transformation",
+        "shots": [
+          {
+            "duration_seconds": 4,
+            "visual_description": "A dimly lit, cluttered desk with scattered bills. A worried Gen-Z user nervously scrolls through an empty bank account on their phone.",
+            "on_screen_text": "Paycheck-to-paycheck panic?",
+            "voiceover_line": "Living paycheck to paycheck? Dreading checking your bank balance?",
+            "shot_type": "hook",
+            "image_path": "budgeting_app_genz/variant2/shot0.jpg"
+          },
+          {
+            "duration_seconds": 4,
+            "visual_description": "A hand taps the [App Name] icon. The app's vibrant, organized UI appears, visually simplifying finances. User's expression shifts to curiosity.",
+            "on_screen_text": "[App Name] - Simplify Your Money.",
+            "voiceover_line": "Imagine having total control. [App Name] makes managing your money simple, not stressful.",
+            "shot_type": "solution",
+            "image_path": "budgeting_app_genz/variant2/shot1.jpg"
+          },
+          {
+            "duration_seconds": 4,
+            "visual_description": "The same user, now at a tidy desk, smiling confidently as they look at their app with a 'Savings Goal Achieved!' notification. Brighter lighting.",
+            "on_screen_text": "Financial Peace of Mind.",
+            "voiceover_line": "Set goals, track spending, and watch your financial anxiety disappear. Your future self will thank you.",
+            "shot_type": "proof",
+            "image_path": "budgeting_app_genz/variant2/shot2.jpg"
+          },
+          {
+            "duration_seconds": 3,
+            "visual_description": "App store graphic showing 'Download on the App Store' and 'Get it on Google Play' with [App Name] logo prominent.",
+            "on_screen_text": "Download [App Name] Now!",
+            "voiceover_line": "Ready for financial freedom? Get [App Name] today.",
+            "shot_type": "cta",
+            "image_path": "budgeting_app_genz/variant2/shot3.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

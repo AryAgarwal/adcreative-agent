@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>AdCreative Agent</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>AdCreative Agent</h1>
+    <p class="subtitle">Data-grounded storyboard generator &mdash; durably orchestrated with Temporal</p>
+  </header>
+
+  <main>
+    <section id="log-panel" class="panel">
+      <h2>Workflow / Orchestration</h2>
+      <p class="hint">Kill the worker process mid-run, restart it, and watch this resume where it left off &mdash; no re-run of completed steps.</p>
+      <ol id="activity-list"></ol>
+      <details>
+        <summary>Raw event log</summary>
+        <pre id="raw-log"></pre>
+      </details>
+    </section>
+
+    <section id="result-panel" class="panel">
+      <h2>Storyboard Result</h2>
+      <div id="result-empty" class="hint">Waiting for the pipeline to finish&hellip;</div>
+      <div id="result-content" hidden></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
